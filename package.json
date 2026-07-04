@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "react",
   "private": true,
   "version": "0.0.0",
@@ -25,5 +26,10 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "vite": "^8.0.12"
+=======
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+>>>>>>> dcba17bdb03fe55eeba82c19861f964f3996cd71
   }
 }
